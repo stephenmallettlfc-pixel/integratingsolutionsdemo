@@ -346,12 +346,100 @@ footer.site ul button:hover{color:var(--gold-soft)}
 .is-badge svg{width:26px;height:26px}
 .is-badge b{color:var(--is-gold-soft)}
 
-/* ---------- Integrating Solutions page ---------- */
+/* ---------- Integrating Solutions page — FUTURISTIC OVERHAUL ---------- */
 .is-page{background:var(--is-navy);color:#fff;min-height:100vh}
 .is-page ::selection{background:var(--is-gold);color:#1a1a2e}
-.is-hero{position:relative;overflow:hidden;padding:90px 0 70px;background:
-  radial-gradient(900px 480px at 80% -20%, rgba(201,147,46,.16), transparent 60%),
-  radial-gradient(700px 400px at -5% 105%, rgba(227,176,75,.08), transparent 60%)}
+
+/* Video hero background */
+.is-hero{position:relative;overflow:hidden;padding:90px 0 70px;background:var(--is-navy)}
+.is-hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35;z-index:0;pointer-events:none}
+.is-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,26,.55) 0%,rgba(26,26,46,.92) 100%);z-index:1;pointer-events:none}
+.is-hero .wrap{position:relative;z-index:2}
+
+/* Futuristic glow on IS logo mark */
+.is-logo-row svg{filter:drop-shadow(0 0 12px rgba(227,176,75,.6))}
+
+/* Neon-glow CTA button */
+.btn-isgold{background:var(--is-gold-soft);color:#1a1a2e;font-weight:700;box-shadow:0 0 24px rgba(227,176,75,.45),0 4px 16px rgba(227,176,75,.25)}
+.btn-isgold:hover{background:#f0c268;transform:translateY(-2px);box-shadow:0 0 40px rgba(227,176,75,.7),0 8px 24px rgba(227,176,75,.35)}
+
+/* Glassmorphism capability cards */
+.cap{background:rgba(35,35,56,.65);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(227,176,75,.18);border-radius:18px;padding:32px;transition:.3s;position:relative;overflow:hidden}
+.cap::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(227,176,75,.06) 0%,transparent 60%);pointer-events:none}
+.cap:hover{border-color:rgba(227,176,75,.55);transform:translateY(-4px);box-shadow:0 0 40px rgba(227,176,75,.15),0 20px 60px rgba(0,0,0,.4)}
+.cap .cap-ic{width:52px;height:52px;border-radius:14px;background:rgba(227,176,75,.13);display:flex;align-items:center;justify-content:center;margin-bottom:18px;box-shadow:0 0 20px rgba(227,176,75,.2)}
+.cap .cap-ic svg{width:26px;height:26px;color:var(--is-gold-soft)}
+
+/* Glassmorphism pricing cards */
+.pcard{background:rgba(35,35,56,.65);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:34px;display:flex;flex-direction:column;position:relative}
+.pcard.hot{border-color:rgba(227,176,75,.5);background:rgba(35,35,56,.75);box-shadow:0 0 40px rgba(227,176,75,.12)}
+
+/* Glassmorphism step cards */
+.step{background:rgba(44,44,69,.6);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:30px;position:relative;transition:.3s}
+.step:hover{border-color:rgba(227,176,75,.4);box-shadow:0 0 30px rgba(227,176,75,.1)}
+
+/* Glassmorphism industry maths card */
+.ind-maths{background:rgba(35,35,56,.7);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(227,176,75,.3);border-radius:18px;padding:30px;box-shadow:0 0 30px rgba(227,176,75,.08)}
+
+/* Glassmorphism ROI calculator */
+.roi-wrap{background:rgba(35,35,56,.7);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(227,176,75,.3);border-radius:22px;padding:44px;max-width:820px;margin:44px auto 0;box-shadow:0 0 50px rgba(227,176,75,.1)}
+
+/* Glassmorphism What's Included cards */
+.incl-card{background:rgba(35,35,56,.65);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:26px;transition:.3s}
+.incl-card:hover{border-color:rgba(227,176,75,.4);transform:translateY(-3px);box-shadow:0 0 30px rgba(227,176,75,.1)}
+.incl-card .ic-icon{width:46px;height:46px;border-radius:12px;background:rgba(227,176,75,.12);display:flex;align-items:center;justify-content:center;margin-bottom:16px;box-shadow:0 0 16px rgba(227,176,75,.2)}
+
+/* Neon-glow stat band */
+.stat{background:rgba(35,35,56,.65);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:30px;text-align:center;transition:.3s}
+.stat:hover{border-color:rgba(227,176,75,.4);box-shadow:0 0 30px rgba(227,176,75,.12)}
+.stat b{text-shadow:0 0 20px rgba(227,176,75,.5)}
+
+/* Futuristic IS section backgrounds */
+.is-sec{padding:70px 0;position:relative}
+.is-sec.alt{background:rgba(15,15,30,.6);backdrop-filter:blur(8px)}
+
+/* Ambient audio control */
+.audio-ctrl{position:fixed;bottom:24px;right:24px;z-index:80;background:rgba(35,35,56,.85);backdrop-filter:blur(12px);border:1px solid rgba(227,176,75,.3);border-radius:99px;padding:10px 18px;display:none;align-items:center;gap:10px;font-size:13px;font-weight:600;color:rgba(255,255,255,.8);cursor:pointer;transition:.2s}
+.audio-ctrl:hover{border-color:var(--is-gold-soft);color:#fff}
+.audio-ctrl.show{display:flex}
+.audio-ctrl svg{width:18px;height:18px;color:var(--is-gold-soft)}
+
+/* Particle canvas overlay */
+#isParticles{position:fixed;inset:0;pointer-events:none;z-index:1;opacity:0;transition:opacity .5s}
+#isParticles.show{opacity:1}
+
+/* Animated gradient text for IS hero heading */
+@keyframes shimmer{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+.is-hero h1 em{
+  font-style:normal;
+  background:linear-gradient(90deg,#e3b04b,#fff8e0,#c9932e,#e3b04b);
+  background-size:300% 300%;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+  animation:shimmer 4s ease infinite;
+}
+
+/* Glowing demo ribbon on IS page */
+.demo-ribbon{
+  background:linear-gradient(90deg,#0d0d1a,#1a1a2e,#0d0d1a);
+  background-size:200% 100%;
+  animation:shimmer 6s ease infinite;
+  border-bottom:1px solid rgba(227,176,75,.2);
+}
+
+/* Feature image cards on IS page */
+.feat-img-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+@media(max-width:900px){.feat-img-grid{grid-template-columns:1fr}}
+.feat-img-card{border-radius:18px;overflow:hidden;border:1px solid rgba(227,176,75,.2);position:relative;transition:.3s}
+.feat-img-card:hover{transform:translateY(-4px);border-color:rgba(227,176,75,.5);box-shadow:0 0 40px rgba(227,176,75,.15)}
+.feat-img-card img{width:100%;height:220px;object-fit:cover;display:block}
+.feat-img-card .fic-label{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(0deg,rgba(10,10,26,.95),transparent);padding:20px 20px 16px;font-size:15px;font-weight:700;color:#fff}
+.feat-img-card .fic-label small{display:block;font-size:12px;font-weight:500;color:rgba(255,255,255,.6);margin-top:3px}
 .is-hero .wrap{position:relative}
 .is-logo-row{display:flex;align-items:center;gap:14px;margin-bottom:38px}
 .is-logo-row svg{width:52px;height:52px}
@@ -590,10 +678,13 @@ footer.site ul button:hover{color:var(--gold-soft)}
 
 <!-- ============ HOME ============ -->
 <main id="page-home" class="page active">
-  <div class="hero">
-    <svg class="mandala tr"><use href="#mandala"/></svg>
-    <svg class="mandala bl"><use href="#mandala"/></svg>
-    <div class="hero-in">
+  <div class="hero" style="position:relative;overflow:hidden">
+    <video style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.18;z-index:0;pointer-events:none" autoplay muted loop playsinline>
+      <source src="assets/restaurant_hero_video.mp4" type="video/mp4">
+    </video>
+    <svg class="mandala tr" style="position:relative;z-index:1"><use href="#mandala"/></svg>
+    <svg class="mandala bl" style="position:relative;z-index:1"><use href="#mandala"/></svg>
+    <div class="hero-in" style="position:relative;z-index:1">
       <div class="orn"><svg style="color:var(--gold)"><use href="#scMark"/></svg></div>
       <p class="kicker">Bold Street · Liverpool</p>
       <h1>Slow-cooked tradition,<br><em>served without the wait.</em></h1>
@@ -837,9 +928,25 @@ footer.site ul button:hover{color:var(--gold-soft)}
     </div>
   </div>
 </main>
+<!-- Particle canvas (IS page only) -->
+<canvas id="isParticles"></canvas>
+<!-- Ambient audio (IS page only) -->
+<audio id="isAmbient" loop preload="none">
+  <source src="assets/ambient_bg.mp3" type="audio/mpeg">
+</audio>
+<!-- Ambient audio control button -->
+<button class="audio-ctrl" id="audioCtrl" onclick="toggleAudio()">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+  <span id="audioLabel">Ambient sound: on</span>
+</button>
+
 <!-- ============ INTEGRATING SOLUTIONS PAGE ============ -->
 <main id="page-is" class="page is-page">
   <div class="is-hero">
+    <video class="is-hero-video" autoplay muted loop playsinline>
+      <source src="assets/is_hero_video.mp4" type="video/mp4">
+    </video>
+    <div class="is-hero-overlay"></div>
     <div class="wrap">
       <div class="is-logo-row">
         <svg><use href="#isMark"/></svg>
@@ -860,6 +967,23 @@ footer.site ul button:hover{color:var(--gold-soft)}
       <p class="is-kicker">What you just used</p>
       <h2>Four reasons your next website needs to be an Integrating Solutions website.</h2>
       <p class="sub">Notice we haven't mentioned the technology once. You don't buy code — you buy a website that actively increases your daily revenue.</p>
+
+      <!-- Feature image cards -->
+      <div class="feat-img-grid">
+        <div class="feat-img-card">
+          <img src="assets/chat_feature.jpg" alt="Intelligent chat assistant" loading="lazy">
+          <div class="fic-label">Intelligent Chat Assistant<small>Answers 24/7, trained on your business</small></div>
+        </div>
+        <div class="feat-img-card">
+          <img src="assets/phone_feature.jpg" alt="24/7 phone answering" loading="lazy">
+          <div class="fic-label">24/7 Phone Answering<small>Every call answered in two rings</small></div>
+        </div>
+        <div class="feat-img-card">
+          <img src="assets/booking_feature.jpg" alt="Automated booking system" loading="lazy">
+          <div class="fic-label">Automated Booking &amp; Ordering<small>Live any hour, instant confirmation</small></div>
+        </div>
+      </div>
+
       <div class="cap-grid">
         <div class="cap">
           <span class="you-saw">You tried this</span>
@@ -1372,6 +1496,24 @@ function go(page){
   document.getElementById('chatFab').style.display = isIS?'none':'';
   document.getElementById('backDemo').classList.toggle('show',isIS);
   if(isIS) closeChat();
+  // IS page media: particles + ambient audio
+  const pCanvas = document.getElementById('isParticles');
+  const aCtrl   = document.getElementById('audioCtrl');
+  const amb     = document.getElementById('isAmbient');
+  if(pCanvas) pCanvas.classList.toggle('show', isIS);
+  if(aCtrl)   aCtrl.classList.toggle('show', isIS);
+  if(isIS && amb){
+    amb.volume = 0.18;
+    amb.play().then(()=>{
+      window._audioOn = true;
+      const lbl = document.getElementById('audioLabel');
+      if(lbl) lbl.textContent = 'Ambient sound: on';
+    }).catch(()=>{});
+  }
+  if(!isIS && amb && window._audioOn){
+    amb.pause();
+    window._audioOn = false;
+  }
   window.scrollTo({top:0});
 }
 go('home');
@@ -1687,6 +1829,69 @@ function sendFree(){
   if(/park/.test(l)) return botSay("Street parking on Bold Street is free after 6pm, and Q-Park Hanover Street is four minutes’ walk. Anything else?",mainChips);
   botSay("I can help with bookings, the menu, allergens or opening hours — which would you like?",mainChips);
 }
+
+/* ================= AMBIENT AUDIO + PARTICLES ================= */
+window._audioOn = false;
+
+function toggleAudio(){
+  const amb = document.getElementById('isAmbient');
+  const lbl = document.getElementById('audioLabel');
+  const ctrl = document.getElementById('audioCtrl');
+  if(window._audioOn){
+    amb.pause();
+    window._audioOn = false;
+    if(lbl) lbl.textContent = 'Ambient sound: off';
+    if(ctrl) ctrl.style.opacity = '0.55';
+  } else {
+    amb.volume = 0.18;
+    amb.play().catch(()=>{});
+    window._audioOn = true;
+    if(lbl) lbl.textContent = 'Ambient sound: on';
+    if(ctrl) ctrl.style.opacity = '1';
+  }
+}
+
+// IS page media controls are handled inside go() above.
+
+/* ================= PARTICLE SYSTEM ================= */
+(function(){
+  const canvas = document.getElementById('isParticles');
+  const ctx = canvas.getContext('2d');
+  let W, H, particles = [], raf;
+  const COUNT = 60;
+
+  function resize(){ W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
+  window.addEventListener('resize', resize);
+  resize();
+
+  function rand(a,b){ return a + Math.random()*(b-a); }
+
+  function mkParticle(){
+    return {
+      x: rand(0,W), y: rand(0,H),
+      r: rand(1,2.5),
+      vx: rand(-0.15,0.15), vy: rand(-0.3,-0.05),
+      alpha: rand(0.1,0.5),
+      color: Math.random() > 0.5 ? '227,176,75' : '100,200,220'
+    };
+  }
+
+  for(let i=0;i<COUNT;i++) particles.push(mkParticle());
+
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    particles.forEach(p=>{
+      ctx.beginPath();
+      ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle = `rgba(${p.color},${p.alpha})`;
+      ctx.fill();
+      p.x += p.vx; p.y += p.vy;
+      if(p.y < -5 || p.x < -5 || p.x > W+5){ Object.assign(p, mkParticle()); p.y = H+5; }
+    });
+    raf = requestAnimationFrame(draw);
+  }
+  draw();
+})();
 
 /* ================= INDUSTRY SELECTOR ================= */
 function showInd(id, btn){
